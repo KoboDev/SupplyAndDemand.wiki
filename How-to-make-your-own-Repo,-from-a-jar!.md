@@ -37,7 +37,9 @@ You should be only doing this if the repo or jar is no-longer obtainable on the 
 Also,
 
 YOURNAMEHERE = Your username 
+
 YOURGITHUBREPO = Your github project
+
 YOURGITHUBBRANCH = The projects branch
 
 If that was ever confusing.
