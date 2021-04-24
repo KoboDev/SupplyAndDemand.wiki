@@ -1,5 +1,6 @@
 # Prerequisites
 Git, just grab it.
+
 Maven, just grab it.
 
 [Git Downloads](https://git-scm.com/downloads)
