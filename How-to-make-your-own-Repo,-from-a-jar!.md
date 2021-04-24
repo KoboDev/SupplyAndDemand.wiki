@@ -1,6 +1,9 @@
 # Prerequisites
 Git, just grab it.
+Maven, just grab it.
+
 [Git Downloads](https://git-scm.com/downloads)
+[Maven Downloads](https://maven.apache.org/download.cgi)
 
 # Step 1.
 Grab your .jar that you want to use.
